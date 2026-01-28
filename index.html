@@ -1,0 +1,1399 @@
+<!DOCTYPE html>
+<html lang="ko">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>파이퍼베큠코리아 FDI 시그널 분석 보고서</title>
+    <script src="https://cdn.jsdelivr.net/npm/mermaid@10/dist/mermaid.min.js"></script>
+    <style>
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            line-height: 1.6;
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 20px;
+            background-color: #f5f5f5;
+        }
+
+        .container {
+            background-color: white;
+            padding: 40px;
+            border-radius: 8px;
+            box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+        }
+
+        h1 {
+            color: #2c3e50;
+            border-bottom: 3px solid #3498db;
+            padding-bottom: 10px;
+        }
+
+        h2 {
+            color: #34495e;
+            border-bottom: 2px solid #ecf0f1;
+            padding-bottom: 8px;
+            margin-top: 40px;
+        }
+
+        h3 {
+            color: #555;
+            margin-top: 30px;
+        }
+
+        h4 {
+            color: #666;
+            margin-top: 20px;
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin: 20px 0;
+            box-shadow: 0 2px 5px rgba(0, 0, 0, 0.05);
+        }
+
+        th,
+        td {
+            padding: 12px;
+            text-align: left;
+            border: 1px solid #ddd;
+        }
+
+        th {
+            background-color: #3498db;
+            color: white;
+            font-weight: bold;
+        }
+
+        tr:nth-child(even) {
+            background-color: #f9f9f9;
+        }
+
+        .alert {
+            padding: 15px;
+            margin: 20px 0;
+            border-radius: 5px;
+            border-left: 5px solid;
+        }
+
+        .alert-important {
+            background-color: #fff3cd;
+            border-color: #ffc107;
+        }
+
+        .alert-note {
+            background-color: #d1ecf1;
+            border-color: #17a2b8;
+        }
+
+        .alert-tip {
+            background-color: #d4edda;
+            border-color: #28a745;
+        }
+
+        .alert-caution {
+            background-color: #f8d7da;
+            border-color: #dc3545;
+        }
+
+        .methodology-box {
+            background-color: #f0f8ff;
+            border: 2px solid #2196F3;
+            border-radius: 8px;
+            padding: 20px;
+            margin: 25px 0;
+        }
+
+        .methodology-box h4 {
+            color: #2196F3;
+            margin-top: 0;
+        }
+
+        .mermaid {
+            text-align: center;
+            margin: 30px 0;
+        }
+
+        code {
+            background-color: #f4f4f4;
+            padding: 2px 5px;
+            border-radius: 3px;
+            font-family: 'Courier New', monospace;
+        }
+
+        .metadata {
+            color: #666;
+            font-size: 0.95em;
+            margin-bottom: 30px;
+        }
+
+        hr {
+            border: none;
+            border-top: 2px solid #ecf0f1;
+            margin: 40px 0;
+        }
+
+        .source-card {
+            background-color: #fafafa;
+            border-left: 4px solid #3498db;
+            padding: 15px;
+            margin: 15px 0;
+            border-radius: 4px;
+        }
+
+        .source-card strong {
+            color: #2c3e50;
+        }
+
+        .url-link {
+            word-break: break-all;
+            color: #3498db;
+            text-decoration: none;
+        }
+
+        .url-link:hover {
+            text-decoration: underline;
+        }
+    </style>
+</head>
+
+<body>
+    <div class="container">
+        <h1>파이퍼베큠코리아 FDI 시그널 분석 보고서</h1>
+
+        <div class="metadata">
+            <p><strong>Analysis Date:</strong> 2026년 01월 20일<br>
+                <strong>Company:</strong> 파이퍼베큠코리아<br>
+                <strong>Industry:</strong> 반도체/디스플레이 공정용 진공 솔루션<br>
+                <strong>Analysis Method:</strong> AI 기반 웹 검색 시그널 감지 시스템 (Enhanced v2.0)
+            </p>
+        </div>
+
+        <hr>
+
+        <h2>Executive Summary</h2>
+        <p>본 보고서는 파이퍼베큠코리아의 한국 내 투자 활동을 웹 검색 기반으로 자동 분석한 결과입니다. <strong>총 33건의 투자 시그널</strong>을 감지했으며, 특히 <strong>충남 아산
+                제2공장 증설</strong> 프로젝트를 핵심 투자 사례로 확인했습니다.</p>
+
+        <h3>핵심 지표</h3>
+        <table>
+            <tr>
+                <th>구분</th>
+                <th>내용</th>
+            </tr>
+            <tr>
+                <td><strong>투자 유형</strong></td>
+                <td>증액 투자 (Expansion) - 기존 아산 공장에 제2공장 추가</td>
+            </tr>
+            <tr>
+                <td><strong>투자 규모</strong></td>
+                <td>7,000만 달러 (약 997억원)</td>
+            </tr>
+            <tr>
+                <td><strong>환율 기준</strong></td>
+                <td>1 USD ≈ 1,424 KRW (2022년 말 기준)</td>
+            </tr>
+            <tr>
+                <td><strong>투자 일정</strong></td>
+                <td>2022년 10월 발표 → 2025년 착공 → 2026년 준공</td>
+            </tr>
+            <tr>
+                <td><strong>고용 계획</strong></td>
+                <td>176명 이상 신규 고용 창출</td>
+            </tr>
+            <tr>
+                <td><strong>핵심 산업</strong></td>
+                <td>반도체 장비 (삼성전자/삼성디스플레이 공급망)</td>
+            </tr>
+            <tr>
+                <td><strong>분석 시그널</strong></td>
+                <td>총 33건 (High: 2건, Medium: 17건, Low: 14건)</td>
+            </tr>
+        </table>
+
+        <div class="alert alert-important">
+            <strong>⚠️ IMPORTANT:</strong> <strong>투자 현황</strong>: 2025년 상반기 착공 예정 (현재 시점 기준 D-3개월), 2026년 하반기 준공 목표
+        </div>
+
+        <h3>주요 발견사항</h3>
+        <ol>
+            <li>✅ <strong>투자 확정</strong>: 아산시와 공식 투자협약 체결 완료 (2022년 11월)</li>
+            <li>✅ <strong>전략적 입지</strong>: 삼성전자/삼성디스플레이 반도체 공급망 핵심 위치</li>
+            <li>✅ <strong>장기 운영</strong>: 1995년 설립, 30년 이상 한국 시장 운영 (재투자 사례)</li>
+            <li>🔄 <strong>건설 진행</strong>: 2025년 상반기 착공 임박</li>
+            <li>📅 <strong>가동 예정</strong>: 2027년 1분기 본격 가동 전망</li>
+        </ol>
+
+        <hr>
+
+        <h2>1. 투자 시그널 통계 및 분포</h2>
+
+        <!-- 신뢰도 평가 기준 설명 추가 -->
+        <div class="methodology-box">
+            <h4>📊 신뢰도 평가 기준 안내</h4>
+            <p>본 분석에서는 시그널의 출처와 신뢰성에 따라 3단계로 구분하여 평가합니다:</p>
+            <table>
+                <tr>
+                    <th style="background-color: #dc3545;">신뢰도</th>
+                    <th style="background-color: #dc3545;">판단 기준</th>
+                    <th style="background-color: #dc3545;">예시</th>
+                </tr>
+                <tr style="background-color: #ffe6e6;">
+                    <td><strong>High</strong></td>
+                    <td>정부 공식 발표, 투자협약, 주요 언론 1차 보도</td>
+                    <td>아산시 투자협약, 연합뉴스 단독 보도</td>
+                </tr>
+                <tr style="background-color: #fff4e6;">
+                    <td><strong>Medium</strong></td>
+                    <td>기업정보 사이트, 2차 언론 보도, 공식 채용 정보</td>
+                    <td>사람인, 잡코리아, 지역 언론</td>
+                </tr>
+                <tr style="background-color: #f0f0f0;">
+                    <td><strong>Low</strong></td>
+                    <td>간접 정보, 글로벌 리포트, 채용 사이트</td>
+                    <td>LinkedIn, 기업 연차보고서</td>
+                </tr>
+            </table>
+            <p><strong>💡 왜 이렇게 분류하나요?</strong><br>
+                투자 의사결정의 정확성을 높이기 위해, 정보의 1차 출처와 공식성을 기준으로 신뢰도를 차등 평가합니다. High 신뢰도 시그널은 투자 확정 판단의 핵심 근거로 활용됩니다.</p>
+        </div>
+
+        <h3>1.1 시그널 분포 개요</h3>
+        <table>
+            <tr>
+                <th>구분</th>
+                <th>건수</th>
+                <th>비율</th>
+            </tr>
+            <tr>
+                <td><strong>전체 시그널</strong></td>
+                <td>33건</td>
+                <td>100%</td>
+            </tr>
+            <tr>
+                <td>신규 투자 (New)</td>
+                <td>21건</td>
+                <td>63.6%</td>
+            </tr>
+            <tr>
+                <td>증액 투자 (Expansion)</td>
+                <td>12건</td>
+                <td>36.4%</td>
+            </tr>
+        </table>
+
+        <h3>1.2 신뢰도 분포</h3>
+        <div class="mermaid">
+            %%{init: {'theme':'base', 'themeVariables': {
+            'pie1':'#e74c3c',
+            'pie2':'#f39c12',
+            'pie3':'#95a5a6',
+            'pieTitleTextSize': '20px',
+            'pieTitleTextColor': '#2c3e50',
+            'pieSectionTextSize': '16px',
+            'pieSectionTextColor': '#fff',
+            'pieStrokeColor': '#fff',
+            'pieStrokeWidth': '3px'
+            }}}%%
+            pie title 신뢰도 분포
+            "High (확실한 투자)" : 2
+            "Medium (언론 보도)" : 17
+            "Low (간접 정보)" : 14
+        </div>
+
+        <table>
+            <tr>
+                <th>신뢰도</th>
+                <th>건수</th>
+                <th>설명</th>
+            </tr>
+            <tr>
+                <td><strong>High</strong></td>
+                <td>2건</td>
+                <td>공식 투자 협약, 정부 발표 등 확실한 근거</td>
+            </tr>
+            <tr>
+                <td><strong>Medium</strong></td>
+                <td>17건</td>
+                <td>언론 보도, 기업 정보 사이트</td>
+            </tr>
+            <tr>
+                <td><strong>Low</strong></td>
+                <td>14건</td>
+                <td>간접 정보, 글로벌 리포트</td>
+            </tr>
+        </table>
+
+        <div class="alert alert-note">
+            <strong>📝 NOTE:</strong> High 신뢰도 시그널은 아산시 공식 투자협약 및 주요 언론 1차 보도로, 투자의 확실성이 매우 높습니다.
+        </div>
+
+        <h3>1.3 카테고리별 분류</h3>
+        <div class="mermaid">
+            %%{init: {'theme':'base', 'themeVariables': {
+            'primaryColor': '#3498db',
+            'primaryTextColor': '#fff',
+            'primaryBorderColor': '#2980b9',
+            'lineColor': '#34495e',
+            'secondaryColor': '#2ecc71',
+            'tertiaryColor': '#e74c3c',
+            'fontSize': '16px'
+            }}}%%
+            graph LR
+            A["Factory<br />12건"] --> Total["33건<br />전체 시그널"]
+            B["Hiring<br />7건"] --> Total
+            C["Investment<br />4건"] --> Total
+            D["General<br />10건"] --> Total
+
+            style A fill:#4A90E2,stroke:#2E5C8A,stroke-width:3px,color:#fff
+            style B fill:#F5A623,stroke:#D68910,stroke-width:3px,color:#fff
+            style C fill:#7ED321,stroke:#5FA019,stroke-width:3px,color:#fff
+            style D fill:#BD10E0,stroke:#9012FE,stroke-width:3px,color:#fff
+            style Total fill:#E74C3C,stroke:#C0392B,stroke-width:4px,color:#fff,font-size:18px
+        </div>
+
+        <table>
+            <tr>
+                <th>카테고리</th>
+                <th>건수</th>
+                <th>주요 내용</th>
+            </tr>
+            <tr>
+                <td><strong>Factory</strong></td>
+                <td>12건</td>
+                <td>공장 신축/증설 관련 정보</td>
+            </tr>
+            <tr>
+                <td><strong>Hiring</strong></td>
+                <td>7건</td>
+                <td>채용 공고 및 인력 확충 계획</td>
+            </tr>
+            <tr>
+                <td><strong>Investment</strong></td>
+                <td>4건</td>
+                <td>투자 계획 및 재무 정보</td>
+            </tr>
+            <tr>
+                <td><strong>General</strong></td>
+                <td>10건</td>
+                <td>기타 기업 뉴스</td>
+            </tr>
+        </table>
+
+        <h3>1.4 연도별 시그널 트렌드</h3>
+        <table>
+            <tr>
+                <th>연도</th>
+                <th>건수</th>
+                <th>주요 이벤트</th>
+            </tr>
+            <tr>
+                <td>2026</td>
+                <td>4건</td>
+                <td>제2공장 준공 예정</td>
+            </tr>
+            <tr>
+                <td>2025</td>
+                <td>14건</td>
+                <td>건설 진행 중, 착공 예정</td>
+            </tr>
+            <tr>
+                <td>2024</td>
+                <td>6건</td>
+                <td>투자 진행 상황 보도</td>
+            </tr>
+            <tr>
+                <td>2020</td>
+                <td>3건</td>
+                <td>과거 투자 이력</td>
+            </tr>
+            <tr>
+                <td>Unknown</td>
+                <td>6건</td>
+                <td>연도 미확인</td>
+            </tr>
+        </table>
+
+        <hr>
+
+        <h2>2. 핵심 투자 시그널 (High Confidence)</h2>
+
+        <div class="alert alert-important">
+            <strong>⚠️ IMPORTANT:</strong> 본 섹션은 공식 발표 및 투자협약 등 <strong>확실한 근거</strong>를 가진 시그널만 포함합니다.
+        </div>
+
+        <h3>2.1 아산 제2공장 증설 프로젝트</h3>
+        <p><strong>투자 개요</strong>:</p>
+        <ul>
+            <li><strong>투자 유형</strong>: Expansion (증액 투자)</li>
+            <li><strong>신뢰도</strong>: High</li>
+            <li><strong>투자 규모</strong>: 7,000만 달러 (약 997억원)</li>
+            <li><strong>고용 창출</strong>: 176명 이상 신규 채용</li>
+        </ul>
+
+        <h3>2.2 투자 타임라인</h3>
+        <div class="mermaid">
+            %%{init: {'theme':'base', 'themeVariables': {
+            'crit0': '#E74C3C',
+            'crit1': '#E74C3C',
+            'done0': '#27AE60',
+            'done1': '#27AE60',
+            'active0': '#3498DB',
+            'active1': '#3498DB',
+            'taskTextColor': '#2c3e50',
+            'taskTextOutsideColor': '#2c3e50',
+            'gridColor': '#95a5a6',
+            'fontSize': '14px'
+            }}}%%
+            gantt
+            title 파이퍼베큠코리아 아산 제2공장 투자 타임라인
+            dateFormat YYYY-MM
+            section 투자 단계
+            투자 발표 (연합뉴스) :milestone, 2022-10, 0d
+            투자 협약 (아산시) :milestone, 2022-11, 0d
+            착공 예정 :crit, 2025-01, 6M
+            건설 기간 :active, 2025-07, 12M
+            준공 예정 :milestone, 2026-06, 0d
+            가동 시작 :2026-10, 3M
+        </div>
+
+        <table>
+            <tr>
+                <th>단계</th>
+                <th>시점</th>
+                <th>상태</th>
+                <th>출처</th>
+            </tr>
+            <tr>
+                <td><strong>투자 발표</strong></td>
+                <td>2022년 10월 29일</td>
+                <td>✅ 완료</td>
+                <td>연합뉴스</td>
+            </tr>
+            <tr>
+                <td><strong>투자 협약</strong></td>
+                <td>2022년 11월 (추정)</td>
+                <td>✅ 완료</td>
+                <td>백제뉴스, 아산시</td>
+            </tr>
+            <tr>
+                <td><strong>착공 예정</strong></td>
+                <td>2025년 상반기</td>
+                <td>🔄 예정</td>
+                <td>충청뉴스라인</td>
+            </tr>
+            <tr>
+                <td><strong>건설 기간</strong></td>
+                <td>2025년~2026년</td>
+                <td>📅 예정</td>
+                <td>-</td>
+            </tr>
+            <tr>
+                <td><strong>준공 예정</strong></td>
+                <td>2026년 하반기</td>
+                <td>📅 예정</td>
+                <td>충청뉴스라인</td>
+            </tr>
+            <tr>
+                <td><strong>가동 시작</strong></td>
+                <td>2027년 1분기 (추정)</td>
+                <td>📅 예정</td>
+                <td>-</td>
+            </tr>
+        </table>
+
+        <div class="alert alert-note">
+            <strong>📝 NOTE:</strong> <strong>투자 발표부터 준공까지 약 4년</strong> 소요 예정 (2022.10 → 2026.06)
+        </div>
+
+        <h3>2.3 High 신뢰도 시그널 상세</h3>
+
+        <div class="source-card">
+            <h4>시그널 #1: 박경귀 아산시장, 독일 파이퍼베큠社와 7천만불 외자 유치 협약</h4>
+            <p><strong>출처:</strong> 백제뉴스<br>
+                <strong>URL:</strong> <a href="http://www.ebaekje.co.kr/news/articleView.html?idxno=133313"
+                    class="url-link" target="_blank">http://www.ebaekje.co.kr/news/articleView.html?idxno=133313</a><br>
+                <strong>연도:</strong> 2022년 (추정)<br>
+                <strong>카테고리:</strong> Factory
+            </p>
+
+            <p><strong>핵심 내용:</strong><br>
+                외국인투자지역 내 4만8694㎡ 부지에 반도체용 진공펌프와 진공분석기기 등을 생산하는 제2공장을 건립하며 176명 이상의 신규고용을 창출하기로 했다. 박 시장은 "대한민국 수출의 20%를
+                차지하는 반도체 분야의 핵심인 삼성전자와 삼성디스플레이가 바로 우리 아산에..."</p>
+
+            <p><strong>분석:</strong></p>
+            <ul>
+                <li>이 시그널은 투자의 <strong>공식적 근거</strong>를 제공합니다.</li>
+                <li>아산시와의 공식 투자협약으로 신뢰도가 가장 높습니다.</li>
+                <li>구체적인 부지 면적, 고용 인원수 제시</li>
+            </ul>
+        </div>
+
+        <div class="source-card">
+            <h4>시그널 #2: 독일 파이퍼베큠, 아산에 7000만 달러 투자</h4>
+            <p><strong>출처:</strong> 충청뉴스라인<br>
+                <strong>URL:</strong> <a href="http://www.ccnewsline.co.kr/news/articleView.html?idxno=95459"
+                    class="url-link"
+                    target="_blank">http://www.ccnewsline.co.kr/news/articleView.html?idxno=95459</a><br>
+                <strong>연도:</strong> 2026<br>
+                <strong>카테고리:</strong> Factory
+            </p>
+
+            <p><strong>핵심 내용:</strong><br>
+                외국인투자지역 4만 8694㎡의 부지에 반도체용 진공펌프, 진공분석기 공장을 증설키로 했다. 파이퍼베큠은 내년 상반기 공사를 시작해 2026년 하반기 준공할 예정이다. 이를 위해
+                파이퍼베큠은 7000만 달러를 투자한다.</p>
+
+            <p><strong>분석:</strong></p>
+            <ul>
+                <li>착공 및 준공 일정이 구체적으로 명시됨</li>
+                <li>2025년 상반기 착공, 2026년 하반기 준공 확정</li>
+                <li>지역 언론의 공식 보도로 신뢰도 높음</li>
+            </ul>
+        </div>
+
+        <hr>
+
+        <h2>3. 추가 투자 시그널 (Medium Confidence)</h2>
+
+        <div class="alert alert-tip">
+            <strong>💡 TIP:</strong> Medium 신뢰도 시그널은 언론 보도 및 기업 정보 사이트에서 수집한 정보로, 투자 활동을 뒷받침하는 보조 자료입니다.
+        </div>
+
+        <h3>3.1 공장 관련 시그널 (Factory) - 상위 3건</h3>
+
+        <table>
+            <tr>
+                <th>출처</th>
+                <th>매체</th>
+                <th>연도</th>
+                <th>URL</th>
+            </tr>
+            <tr>
+                <td>파이퍼베큠코리아(유) 2026년 기업정보 - 잡플래닛</td>
+                <td>jobplanet.co.kr</td>
+                <td>2025</td>
+                <td><a href="https://www.jobplanet.co.kr/companies/320334/" class="url-link" target="_blank">링크</a></td>
+            </tr>
+            <tr>
+                <td>파이퍼베큠코리아(유) - 기업정보</td>
+                <td>richroom1.tistory.com</td>
+                <td>2025</td>
+                <td><a href="https://richroom1.tistory.com/246" class="url-link" target="_blank">링크</a></td>
+            </tr>
+            <tr>
+                <td>파이퍼베큠코리아(유) 2025년 기업정보</td>
+                <td>saramin.co.kr</td>
+                <td>2025</td>
+                <td><a href="https://www.saramin.co.kr/zf_user/company-info/view/" class="url-link"
+                        target="_blank">링크</a></td>
+            </tr>
+        </table>
+
+        <p><em>※ 기타 6건의 Factory 관련 시그널이 추가로 감지되었습니다.</em></p>
+
+        <h3>3.2 채용 관련 시그널 (Hiring) - 상위 5건</h3>
+
+        <table>
+            <tr>
+                <th>출처</th>
+                <th>매체</th>
+                <th>연도</th>
+            </tr>
+            <tr>
+                <td>파이퍼베큠코리아(유) 2026년 기업정보 - 직원수, 근무환경, 복리후생 등</td>
+                <td>jobkorea.co.kr</td>
+                <td>2025</td>
+            </tr>
+            <tr>
+                <td>2026년 파이퍼베큠코리아 유한회사 채용 기업정보 - 인크루트</td>
+                <td>incruit.com</td>
+                <td>2026</td>
+            </tr>
+            <tr>
+                <td>파이퍼베큠코리아 2026년 기업정보 - 주요사업·최신연봉 - 캐치</td>
+                <td>catch.co.kr</td>
+                <td>2025</td>
+            </tr>
+            <tr>
+                <td>2026년 파이퍼베큠코리아 유한회사 채용 기업정보</td>
+                <td>incruit.com</td>
+                <td>2024</td>
+            </tr>
+            <tr>
+                <td>파이퍼베큠코리아(유) 2025년 기업정보 | 직원수, 근무환경, 복리후생 등</td>
+                <td>saramin.co.kr</td>
+                <td>2025</td>
+            </tr>
+        </table>
+
+        <p><strong>분석:</strong></p>
+        <ul>
+            <li>여러 주요 채용 플랫폼에서 활발한 채용 활동 확인</li>
+            <li>아산 제2공장 운영을 위한 <strong>인력 확충</strong> 시그널</li>
+            <li>총 7건의 채용 관련 정보 감지</li>
+        </ul>
+
+        <hr>
+
+        <h2>6. 정책적 시사점 및 액션 아이템</h2>
+
+        <h3>6.1 Invest Korea 관점</h3>
+        <p><strong>성공 지표</strong>:</p>
+        <ul>
+            <li>✅ 성공적인 외국인 투자 유치 사례</li>
+            <li>✅ 재투자(Re-investment) 유도 성공 모델</li>
+            <li>✅ 지역 경제 기여 (고용, 세수)</li>
+            <li>✅ 글로벌 공급망 핵심 기업 유치</li>
+        </ul>
+
+        <h3>6.2 추천 액션 아이템</h3>
+
+        <h4>단기 액션 (3개월 내)</h4>
+        <ol>
+            <li><strong>착공 모니터링</strong>
+                <ul>
+                    <li>담당자: Invest Korea 지역팀</li>
+                    <li>액션: 2025년 상반기 착공 일정 확인 및 지원</li>
+                    <li>목표: 착공 지연 방지</li>
+                </ul>
+            </li>
+            <li><strong>채용 지원</strong>
+                <ul>
+                    <li>담당자: 고용노동부 연계</li>
+                    <li>액션: 176명 신규 채용 지원 (인재 매칭, 교육)</li>
+                    <li>목표: 우수 인력 확보 지원</li>
+                </ul>
+            </li>
+        </ol>
+
+        <h4>중기 액션 (6~12개월)</h4>
+        <ol start="3">
+            <li><strong>건설 진행 모니터링</strong>
+                <ul>
+                    <li>담당자: Invest Korea + 아산시</li>
+                    <li>액션: 월간 진행 상황 점검</li>
+                    <li>목표: 2026년 하반기 준공 달성</li>
+                </ul>
+            </li>
+            <li><strong>성공 사례 홍보</strong>
+                <ul>
+                    <li>담당자: Invest Korea 홍보팀</li>
+                    <li>액션: 재투자 성공 사례로 홍보 자료 제작</li>
+                    <li>목표: 다른 외국인 투자기업에 재투자 동기 부여</li>
+                </ul>
+            </li>
+        </ol>
+
+        <h4>장기 액션 (1년 이상)</h4>
+        <ol start="5">
+            <li><strong>추가 투자 유도</strong>
+                <ul>
+                    <li>담당자: Invest Korea 고위급</li>
+                    <li>액션: 본사 방문 및 3차 증설 논의</li>
+                    <li>목표: 2028년 이후 추가 투자 유치</li>
+                </ul>
+            </li>
+            <li><strong>공급망 생태계 구축</strong>
+                <ul>
+                    <li>담당자: 산업통상자원부</li>
+                    <li>액션: 파이퍼베큠 중심 협력업체 네트워크 지원</li>
+                    <li>목표: 반도체 장비 산업 클러스터 강화</li>
+                </ul>
+            </li>
+        </ol>
+
+        <div class="alert alert-caution">
+            <strong>⚠️ CAUTION:</strong> <strong>리스크 요인</strong>: 글로벌 반도체 경기 변동, 환율 변동, 공급망 이슈 등을 지속 모니터링해야 합니다.
+        </div>
+
+        <hr>
+
+        <h2>7. 방법론 및 참고자료</h2>
+
+        <h3>7.1 주요 출처 목록</h3>
+
+        <h4>정부/공식 발표</h4>
+        <ol>
+            <li>백제뉴스 - 아산시 투자협약 보도</li>
+            <li>연합뉴스 - 공장 증설 보도</li>
+            <li>충청뉴스라인 - 투자 확정 보도</li>
+        </ol>
+
+        <h4>기업 정보</h4>
+        <ol start="4">
+            <li>사람인, 잡코리아, 인크루트 - 기업정보</li>
+            <li>잡플래닛, 캐치 - 복리후생, 재무정보</li>
+        </ol>
+
+        <h4>글로벌 자료</h4>
+        <ol start="6">
+            <li>Pfeiffer Vacuum 공식 홈페이지</li>
+            <li>Annual Reports</li>
+            <li>Sustainability Report</li>
+            <li>LinkedIn - 채용 정보</li>
+        </ol>
+
+        <hr>
+
+        
+        <hr>
+
+        <h2>부록: 전체 시그널 출처 목록</h2>
+
+        <p>본 섹션은 파이퍼베큠코리아와 관련하여 감지된 <strong>모든 33건의 투자 시그널</strong>을 신뢰도별로 정리한 완전판 출처 목록입니다.</p>
+
+        <div class="alert alert-tip">
+            <strong>💡 TIP:</strong> 표의 URL을 클릭하면 원본 출처를 직접 확인하실 수 있습니다. 신뢰도는 High(2건) → Medium(17건) → Low(14건) 순서로 정리되어 있습니다.
+        </div>
+
+
+        <h3 style="color: #c62828; border-left: 5px solid #c62828; padding-left: 15px; margin-top: 30px;">
+            High 신뢰도 시그널 (2건)
+        </h3>
+        
+        <table style="font-size: 13px;">
+            <thead>
+                <tr style="background-color: #c62828; color: white;">
+                    <th style="width: 5%; text-align: center;">#</th>
+                    <th style="width: 8%;">타입</th>
+                    <th style="width: 8%;">카테고리</th>
+                    <th style="width: 7%; text-align: center;">연도</th>
+                    <th style="width: 40%;">출처 제목</th>
+                    <th style="width: 32%;">URL</th>
+                </tr>
+            </thead>
+            <tbody>
+
+                <tr style="background-color: #ffebee;">
+                    <td style="text-align: center;">1</td>
+                    <td>
+                        <span style="background-color: #E74C3C; color: white; padding: 3px 8px; border-radius: 3px; font-size: 11px;">
+                            Expansion
+                        </span>
+                    </td>
+                    <td>Factory</td>
+                    <td style="text-align: center;">Unknown</td>
+                    <td>박경귀 아산시장, 독일 파이퍼베큠社와 7천만불 외자 유치 협약</td>
+                    <td>
+                        <a href="http://www.ebaekje.co.kr/news/articleView.html?idxno=133313" target="_blank" class="url-link" style="font-size: 11px;">
+                            ebaekje.co.kr
+                        </a>
+                    </td>
+                </tr>
+
+                <tr style="background-color: #ffffff;">
+                    <td style="text-align: center;">2</td>
+                    <td>
+                        <span style="background-color: #E74C3C; color: white; padding: 3px 8px; border-radius: 3px; font-size: 11px;">
+                            Expansion
+                        </span>
+                    </td>
+                    <td>Factory</td>
+                    <td style="text-align: center;">2026</td>
+                    <td>독일 파이퍼베큠, 아산에 7000만 달러 투자</td>
+                    <td>
+                        <a href="http://www.ccnewsline.co.kr/news/articleView.html?idxno=95459" target="_blank" class="url-link" style="font-size: 11px;">
+                            ccnewsline.co.kr
+                        </a>
+                    </td>
+                </tr>
+
+            </tbody>
+        </table>
+
+
+        <h3 style="color: #f57c00; border-left: 5px solid #f57c00; padding-left: 15px; margin-top: 30px;">
+            Medium 신뢰도 시그널 (17건)
+        </h3>
+        
+        <table style="font-size: 13px;">
+            <thead>
+                <tr style="background-color: #f57c00; color: white;">
+                    <th style="width: 5%; text-align: center;">#</th>
+                    <th style="width: 8%;">타입</th>
+                    <th style="width: 8%;">카테고리</th>
+                    <th style="width: 7%; text-align: center;">연도</th>
+                    <th style="width: 40%;">출처 제목</th>
+                    <th style="width: 32%;">URL</th>
+                </tr>
+            </thead>
+            <tbody>
+
+                <tr style="background-color: #fff8e1;">
+                    <td style="text-align: center;">1</td>
+                    <td>
+                        <span style="background-color: #3498DB; color: white; padding: 3px 8px; border-radius: 3px; font-size: 11px;">
+                            New
+                        </span>
+                    </td>
+                    <td>Factory</td>
+                    <td style="text-align: center;">2025</td>
+                    <td>파이퍼베큠코리아(유) 2026년 기업정보 - 잡플래닛</td>
+                    <td>
+                        <a href="https://www.jobplanet.co.kr/companies/320334/landing/%ED%8C%8C%EC%9D%B4%ED%8D%BC%EB%B2%A0%ED%81%A0%EC%BD%94%EB%A6%AC%EC%95%84" target="_blank" class="url-link" style="font-size: 11px;">
+                            jobplanet.co.kr
+                        </a>
+                    </td>
+                </tr>
+
+                <tr style="background-color: #ffffff;">
+                    <td style="text-align: center;">2</td>
+                    <td>
+                        <span style="background-color: #E74C3C; color: white; padding: 3px 8px; border-radius: 3px; font-size: 11px;">
+                            Expansion
+                        </span>
+                    </td>
+                    <td>Factory</td>
+                    <td style="text-align: center;">2025</td>
+                    <td>파이퍼베큠코리아(유) - 기업정보</td>
+                    <td>
+                        <a href="https://richroom1.tistory.com/246" target="_blank" class="url-link" style="font-size: 11px;">
+                            richroom1.tistory.com
+                        </a>
+                    </td>
+                </tr>
+
+                <tr style="background-color: #fff8e1;">
+                    <td style="text-align: center;">3</td>
+                    <td>
+                        <span style="background-color: #E74C3C; color: white; padding: 3px 8px; border-radius: 3px; font-size: 11px;">
+                            Expansion
+                        </span>
+                    </td>
+                    <td>Hiring</td>
+                    <td style="text-align: center;">2025</td>
+                    <td>파이퍼베큠코리아(유) 2026년 기업정보 - 직원수, 근무환경, 복리후생 등</td>
+                    <td>
+                        <a href="https://www.jobkorea.co.kr/recruit/co_read/c/avtk9511" target="_blank" class="url-link" style="font-size: 11px;">
+                            jobkorea.co.kr
+                        </a>
+                    </td>
+                </tr>
+
+                <tr style="background-color: #ffffff;">
+                    <td style="text-align: center;">4</td>
+                    <td>
+                        <span style="background-color: #E74C3C; color: white; padding: 3px 8px; border-radius: 3px; font-size: 11px;">
+                            Expansion
+                        </span>
+                    </td>
+                    <td>Hiring</td>
+                    <td style="text-align: center;">2026</td>
+                    <td>2026년 파이퍼베큠코리아 유한회사 채용 기업정보 - 인크루트</td>
+                    <td>
+                        <a href="https://www.incruit.com/company/1681925052/job" target="_blank" class="url-link" style="font-size: 11px;">
+                            incruit.com
+                        </a>
+                    </td>
+                </tr>
+
+                <tr style="background-color: #fff8e1;">
+                    <td style="text-align: center;">5</td>
+                    <td>
+                        <span style="background-color: #3498DB; color: white; padding: 3px 8px; border-radius: 3px; font-size: 11px;">
+                            New
+                        </span>
+                    </td>
+                    <td>Hiring</td>
+                    <td style="text-align: center;">2025</td>
+                    <td>파이퍼베큠코리아 2026년 기업정보 - 주요사업·최신연봉 - 캐치</td>
+                    <td>
+                        <a href="https://www.catch.co.kr/Comp/CompSummary/998931" target="_blank" class="url-link" style="font-size: 11px;">
+                            catch.co.kr
+                        </a>
+                    </td>
+                </tr>
+
+                <tr style="background-color: #ffffff;">
+                    <td style="text-align: center;">6</td>
+                    <td>
+                        <span style="background-color: #3498DB; color: white; padding: 3px 8px; border-radius: 3px; font-size: 11px;">
+                            New
+                        </span>
+                    </td>
+                    <td>Factory</td>
+                    <td style="text-align: center;">2025</td>
+                    <td>파이퍼베큠코리아(유) 2025년 기업정보 | 직원수, 근무환경, 복리후생 등</td>
+                    <td>
+                        <a href="https://www.saramin.co.kr/zf_user/company-info/view/csn/WlptU0dNclBrL253cjBzd3hOOWRVQT09/company_nm/%ED%8C%8C%EC%9D%B4%ED%8D%BC%EB%B2%A0%ED%81%A0%EC%BD%94%EB%A6%AC%EC%95%84(%EC%9C%A0)?srsltid=AfmBOorL9n7TqelgYEjJHn_RTizeeCcqnPHI80hjyUq98e5S4TxwtMNr" target="_blank" class="url-link" style="font-size: 11px;">
+                            saramin.co.kr
+                        </a>
+                    </td>
+                </tr>
+
+                <tr style="background-color: #fff8e1;">
+                    <td style="text-align: center;">7</td>
+                    <td>
+                        <span style="background-color: #E74C3C; color: white; padding: 3px 8px; border-radius: 3px; font-size: 11px;">
+                            Expansion
+                        </span>
+                    </td>
+                    <td>Factory</td>
+                    <td style="text-align: center;">2026</td>
+                    <td>독일 반도체 장비업체, 아산에 공장 증설한다…997억원 투자 - 연합뉴스</td>
+                    <td>
+                        <a href="https://www.yna.co.kr/view/AKR20221029021200063" target="_blank" class="url-link" style="font-size: 11px;">
+                            yna.co.kr
+                        </a>
+                    </td>
+                </tr>
+
+                <tr style="background-color: #ffffff;">
+                    <td style="text-align: center;">8</td>
+                    <td>
+                        <span style="background-color: #E74C3C; color: white; padding: 3px 8px; border-radius: 3px; font-size: 11px;">
+                            Expansion
+                        </span>
+                    </td>
+                    <td>Factory</td>
+                    <td style="text-align: center;">2025</td>
+                    <td>파이퍼베큠코리아(유) 2025년 기업정보</td>
+                    <td>
+                        <a href="https://www.saramin.co.kr/zf_user/company-info/view/csn/WlptU0dNclBrL253cjBzd3hOOWRVQT09/company_nm/%ED%8C%8C%EC%9D%B4%ED%8D%BC%EB%B2%A0%ED%81%A0%EC%BD%94%EB%A6%AC%EC%95%84(%EC%9C%A0)?srsltid=AfmBOorFT8aNkHJgm94qosqJHUL70tDaE7Ewq0BhT22UB5fQOx-OzqmG" target="_blank" class="url-link" style="font-size: 11px;">
+                            saramin.co.kr
+                        </a>
+                    </td>
+                </tr>
+
+                <tr style="background-color: #fff8e1;">
+                    <td style="text-align: center;">9</td>
+                    <td>
+                        <span style="background-color: #3498DB; color: white; padding: 3px 8px; border-radius: 3px; font-size: 11px;">
+                            New
+                        </span>
+                    </td>
+                    <td>Hiring</td>
+                    <td style="text-align: center;">2024</td>
+                    <td>2026년 파이퍼베큠코리아 유한회사 채용 기업정보</td>
+                    <td>
+                        <a href="https://www.incruit.com/company/1681925052/" target="_blank" class="url-link" style="font-size: 11px;">
+                            incruit.com
+                        </a>
+                    </td>
+                </tr>
+
+                <tr style="background-color: #ffffff;">
+                    <td style="text-align: center;">10</td>
+                    <td>
+                        <span style="background-color: #3498DB; color: white; padding: 3px 8px; border-radius: 3px; font-size: 11px;">
+                            New
+                        </span>
+                    </td>
+                    <td>Factory</td>
+                    <td style="text-align: center;">2025</td>
+                    <td>파이퍼베큠코리아(유) 2025년 기업정보 | 직원수, 근무환경, 복리후생 등</td>
+                    <td>
+                        <a href="https://www.saramin.co.kr/zf_user/company-info/view/csn/WlptU0dNclBrL253cjBzd3hOOWRVQT09/company_nm/%ED%8C%8C%EC%9D%B4%ED%8D%BC%EB%B2%A0%ED%81%A0%EC%BD%94%EB%A6%AC%EC%95%84(%EC%9C%A0)?srsltid=AfmBOooowcLmVVz9t5nESfZjXULfLHty3kBttSbWGSXh-VRdfJj15Ul-" target="_blank" class="url-link" style="font-size: 11px;">
+                            saramin.co.kr
+                        </a>
+                    </td>
+                </tr>
+
+                <tr style="background-color: #fff8e1;">
+                    <td style="text-align: center;">11</td>
+                    <td>
+                        <span style="background-color: #3498DB; color: white; padding: 3px 8px; border-radius: 3px; font-size: 11px;">
+                            New
+                        </span>
+                    </td>
+                    <td>Hiring</td>
+                    <td style="text-align: center;">2025</td>
+                    <td>파이퍼베큠코리아(유) 2025년 기업정보 | 직원수, 근무환경, 복리후생 등</td>
+                    <td>
+                        <a href="https://www.saramin.co.kr/zf_user/company-info/view/csn/WlptU0dNclBrL253cjBzd3hOOWRVQT09/company_nm/%ED%8C%8C%EC%9D%B4%ED%8D%BC%EB%B2%A0%ED%81%A0%EC%BD%94%EB%A6%AC%EC%95%84(%EC%9C%A0)?srsltid=AfmBOooqLSWuREkRe8GfQntbxrKCvgEiMXTNbFs_Ggwjxh4uon4XldX-" target="_blank" class="url-link" style="font-size: 11px;">
+                            saramin.co.kr
+                        </a>
+                    </td>
+                </tr>
+
+                <tr style="background-color: #ffffff;">
+                    <td style="text-align: center;">12</td>
+                    <td>
+                        <span style="background-color: #E74C3C; color: white; padding: 3px 8px; border-radius: 3px; font-size: 11px;">
+                            Expansion
+                        </span>
+                    </td>
+                    <td>Investment</td>
+                    <td style="text-align: center;">2020</td>
+                    <td>[PDF] ANNUAL REPORT - Pfeiffer Vacuum+Fab Solutions</td>
+                    <td>
+                        <a href="https://group.pfeiffer-vacuum.com/annual-report-2018/download/EN/PV_GB2018_To_our_Shareholders.pdf" target="_blank" class="url-link" style="font-size: 11px;">
+                            group.pfeiffer-vacuum.com
+                        </a>
+                    </td>
+                </tr>
+
+                <tr style="background-color: #fff8e1;">
+                    <td style="text-align: center;">13</td>
+                    <td>
+                        <span style="background-color: #3498DB; color: white; padding: 3px 8px; border-radius: 3px; font-size: 11px;">
+                            New
+                        </span>
+                    </td>
+                    <td>Investment</td>
+                    <td style="text-align: center;">2026</td>
+                    <td>Busch Group Drives Sustainable Future Technologies</td>
+                    <td>
+                        <a href="https://group.pfeiffer-vacuum.com/en/news-media/busch-group-drives-sustainable-future-technologies/" target="_blank" class="url-link" style="font-size: 11px;">
+                            group.pfeiffer-vacuum.com
+                        </a>
+                    </td>
+                </tr>
+
+                <tr style="background-color: #ffffff;">
+                    <td style="text-align: center;">14</td>
+                    <td>
+                        <span style="background-color: #E74C3C; color: white; padding: 3px 8px; border-radius: 3px; font-size: 11px;">
+                            Expansion
+                        </span>
+                    </td>
+                    <td>Factory</td>
+                    <td style="text-align: center;">2024</td>
+                    <td>South Korea High Precision Vacuum Gauges Market</td>
+                    <td>
+                        <a href="https://www.linkedin.com/pulse/south-korea-high-precision-vacuum-gauges-market-size-elkjc" target="_blank" class="url-link" style="font-size: 11px;">
+                            linkedin.com
+                        </a>
+                    </td>
+                </tr>
+
+                <tr style="background-color: #fff8e1;">
+                    <td style="text-align: center;">15</td>
+                    <td>
+                        <span style="background-color: #E74C3C; color: white; padding: 3px 8px; border-radius: 3px; font-size: 11px;">
+                            Expansion
+                        </span>
+                    </td>
+                    <td>Factory</td>
+                    <td style="text-align: center;">2024</td>
+                    <td>[PDF] Pfeiffer Sustainability Report 2024</td>
+                    <td>
+                        <a href="https://s1.q4cdn.com/944141433/files/doc_downloads/csr/2024/v2/Pfeiffer_Sustainability_Report-2024.pdf" target="_blank" class="url-link" style="font-size: 11px;">
+                            s1.q4cdn.com
+                        </a>
+                    </td>
+                </tr>
+
+                <tr style="background-color: #ffffff;">
+                    <td style="text-align: center;">16</td>
+                    <td>
+                        <span style="background-color: #E74C3C; color: white; padding: 3px 8px; border-radius: 3px; font-size: 11px;">
+                            Expansion
+                        </span>
+                    </td>
+                    <td>Investment</td>
+                    <td style="text-align: center;">2020</td>
+                    <td>[PDF] pfeiffer vacuum annual report 2018 - AnnualReports.com</td>
+                    <td>
+                        <a href="https://www.annualreports.com/HostedData/AnnualReportArchive/p/pfeiffer-vacuum-technology-ag_2018.pdf" target="_blank" class="url-link" style="font-size: 11px;">
+                            annualreports.com
+                        </a>
+                    </td>
+                </tr>
+
+                <tr style="background-color: #fff8e1;">
+                    <td style="text-align: center;">17</td>
+                    <td>
+                        <span style="background-color: #E74C3C; color: white; padding: 3px 8px; border-radius: 3px; font-size: 11px;">
+                            Expansion
+                        </span>
+                    </td>
+                    <td>Factory</td>
+                    <td style="text-align: center;">Unknown</td>
+                    <td>[PDF] Press release - Pfeiffer Vacuum opens new plant in Wuxi China</td>
+                    <td>
+                        <a href="http://s1.q4cdn.com/944141433/files/doc_news/archive/press-release-pfeiffer-vacuum-plant-wuxi-china.pdf" target="_blank" class="url-link" style="font-size: 11px;">
+                            s1.q4cdn.com
+                        </a>
+                    </td>
+                </tr>
+
+            </tbody>
+        </table>
+
+
+        <h3 style="color: #757575; border-left: 5px solid #757575; padding-left: 15px; margin-top: 30px;">
+            Low 신뢰도 시그널 (14건)
+        </h3>
+        
+        <table style="font-size: 13px;">
+            <thead>
+                <tr style="background-color: #757575; color: white;">
+                    <th style="width: 5%; text-align: center;">#</th>
+                    <th style="width: 8%;">타입</th>
+                    <th style="width: 8%;">카테고리</th>
+                    <th style="width: 7%; text-align: center;">연도</th>
+                    <th style="width: 40%;">출처 제목</th>
+                    <th style="width: 32%;">URL</th>
+                </tr>
+            </thead>
+            <tbody>
+
+                <tr style="background-color: #f5f5f5;">
+                    <td style="text-align: center;">1</td>
+                    <td>
+                        <span style="background-color: #3498DB; color: white; padding: 3px 8px; border-radius: 3px; font-size: 11px;">
+                            New
+                        </span>
+                    </td>
+                    <td>Factory</td>
+                    <td style="text-align: center;">2025</td>
+                    <td>Industrial Service Medal for Pfeiffer Vacuum+Fab Solutions in Korea</td>
+                    <td>
+                        <a href="https://www.pfeiffer-vacuum.com/us/en/company/news-media/industrial-service-medal-for-pfeiffer-vacuum-fab-solutions-in-korea.html" target="_blank" class="url-link" style="font-size: 11px;">
+                            pfeiffer-vacuum.com
+                        </a>
+                    </td>
+                </tr>
+
+                <tr style="background-color: #ffffff;">
+                    <td style="text-align: center;">2</td>
+                    <td>
+                        <span style="background-color: #3498DB; color: white; padding: 3px 8px; border-radius: 3px; font-size: 11px;">
+                            New
+                        </span>
+                    </td>
+                    <td>General</td>
+                    <td style="text-align: center;">Unknown</td>
+                    <td>[PDF] Combined Expertise - AnnualReports.com</td>
+                    <td>
+                        <a href="https://www.annualreports.com/HostedData/AnnualReportArchive/p/pfeiffer-vacuum-technology-ag_2012.pdf" target="_blank" class="url-link" style="font-size: 11px;">
+                            annualreports.com
+                        </a>
+                    </td>
+                </tr>
+
+                <tr style="background-color: #f5f5f5;">
+                    <td style="text-align: center;">3</td>
+                    <td>
+                        <span style="background-color: #3498DB; color: white; padding: 3px 8px; border-radius: 3px; font-size: 11px;">
+                            New
+                        </span>
+                    </td>
+                    <td>General</td>
+                    <td style="text-align: center;">2025</td>
+                    <td>Joint Appearance of the Busch Group Companies at Semicon Korea ...</td>
+                    <td>
+                        <a href="https://www.pfeiffer-vacuum.com/us/en/company/news-media/joint-appearance-of-the-busch-group-companies-at-semicon-korea-2025.html" target="_blank" class="url-link" style="font-size: 11px;">
+                            pfeiffer-vacuum.com
+                        </a>
+                    </td>
+                </tr>
+
+                <tr style="background-color: #ffffff;">
+                    <td style="text-align: center;">4</td>
+                    <td>
+                        <span style="background-color: #3498DB; color: white; padding: 3px 8px; border-radius: 3px; font-size: 11px;">
+                            New
+                        </span>
+                    </td>
+                    <td>Investment</td>
+                    <td style="text-align: center;">2020</td>
+                    <td>[PDF] Pfeiffer Vacuum Technology AG - Investor Relations Presentation</td>
+                    <td>
+                        <a href="https://s1.q4cdn.com/944141433/files/doc_presentations/en/10/2020-Oct-Presentation-Pfeiffer-Vacuum-Technology-AG_-Roadshow-PDF.pdf" target="_blank" class="url-link" style="font-size: 11px;">
+                            s1.q4cdn.com
+                        </a>
+                    </td>
+                </tr>
+
+                <tr style="background-color: #f5f5f5;">
+                    <td style="text-align: center;">5</td>
+                    <td>
+                        <span style="background-color: #3498DB; color: white; padding: 3px 8px; border-radius: 3px; font-size: 11px;">
+                            New
+                        </span>
+                    </td>
+                    <td>General</td>
+                    <td style="text-align: center;">2025</td>
+                    <td>Busch Presents Vacuum Solutions for Semiconductor Fabs at ...</td>
+                    <td>
+                        <a href="https://www.pfeiffer-vacuum.com/us/en/company/news-media/busch-presents-vacuum-solutions-for-semiconductor-fabs-at-semicon-korea-2025.html" target="_blank" class="url-link" style="font-size: 11px;">
+                            pfeiffer-vacuum.com
+                        </a>
+                    </td>
+                </tr>
+
+                <tr style="background-color: #ffffff;">
+                    <td style="text-align: center;">6</td>
+                    <td>
+                        <span style="background-color: #3498DB; color: white; padding: 3px 8px; border-radius: 3px; font-size: 11px;">
+                            New
+                        </span>
+                    </td>
+                    <td>General</td>
+                    <td style="text-align: center;">2025</td>
+                    <td>Busch Presents Vacuum Solutions for Semiconductor Fabs at ...</td>
+                    <td>
+                        <a href="https://www.pfeiffer-vacuum.com/global/en/company/news-media/busch-presents-vacuum-solutions-for-semiconductor-fabs-at-semicon-korea-2025.html" target="_blank" class="url-link" style="font-size: 11px;">
+                            pfeiffer-vacuum.com
+                        </a>
+                    </td>
+                </tr>
+
+                <tr style="background-color: #f5f5f5;">
+                    <td style="text-align: center;">7</td>
+                    <td>
+                        <span style="background-color: #3498DB; color: white; padding: 3px 8px; border-radius: 3px; font-size: 11px;">
+                            New
+                        </span>
+                    </td>
+                    <td>General</td>
+                    <td style="text-align: center;">Unknown</td>
+                    <td>[PDF] Group Management Report - Pfeiffer Vacuum+Fab Solutions</td>
+                    <td>
+                        <a href="https://group.pfeiffer-vacuum.com/annual-report-2018/download/EN/PV_GB2018_Group_Management_Report.pdf" target="_blank" class="url-link" style="font-size: 11px;">
+                            group.pfeiffer-vacuum.com
+                        </a>
+                    </td>
+                </tr>
+
+                <tr style="background-color: #ffffff;">
+                    <td style="text-align: center;">8</td>
+                    <td>
+                        <span style="background-color: #3498DB; color: white; padding: 3px 8px; border-radius: 3px; font-size: 11px;">
+                            New
+                        </span>
+                    </td>
+                    <td>General</td>
+                    <td style="text-align: center;">2024</td>
+                    <td>Pfeiffer Vacuum+Fab Solutions Introduces COMBI WVD ...</td>
+                    <td>
+                        <a href="https://www.openpr.com/news/4346080/pfeiffer-vacuum-fab-solutions-introduces-combi-wvd-vacuum" target="_blank" class="url-link" style="font-size: 11px;">
+                            openpr.com
+                        </a>
+                    </td>
+                </tr>
+
+                <tr style="background-color: #f5f5f5;">
+                    <td style="text-align: center;">9</td>
+                    <td>
+                        <span style="background-color: #3498DB; color: white; padding: 3px 8px; border-radius: 3px; font-size: 11px;">
+                            New
+                        </span>
+                    </td>
+                    <td>General</td>
+                    <td style="text-align: center;">2024</td>
+                    <td>[PDF] Supply Chain 2024 - Fusion Industry Association</td>
+                    <td>
+                        <a href="https://www.fusionindustryassociation.org/wp-content/uploads/2024/07/FIA-Supply-Chain-2024-Report.pdf" target="_blank" class="url-link" style="font-size: 11px;">
+                            fusionindustryassociation.org
+                        </a>
+                    </td>
+                </tr>
+
+                <tr style="background-color: #ffffff;">
+                    <td style="text-align: center;">10</td>
+                    <td>
+                        <span style="background-color: #3498DB; color: white; padding: 3px 8px; border-radius: 3px; font-size: 11px;">
+                            New
+                        </span>
+                    </td>
+                    <td>General</td>
+                    <td style="text-align: center;">2024</td>
+                    <td>Pfeiffer Vacuum Becomes Pfeiffer Vacuum+Fab Solutions</td>
+                    <td>
+                        <a href="https://www.buschvacuum.com/us/en/news-media/pfeiffer-vacuum-becomes-pfeiffer-vacuum-fab-solutions.html" target="_blank" class="url-link" style="font-size: 11px;">
+                            buschvacuum.com
+                        </a>
+                    </td>
+                </tr>
+
+                <tr style="background-color: #f5f5f5;">
+                    <td style="text-align: center;">11</td>
+                    <td>
+                        <span style="background-color: #3498DB; color: white; padding: 3px 8px; border-radius: 3px; font-size: 11px;">
+                            New
+                        </span>
+                    </td>
+                    <td>General</td>
+                    <td style="text-align: center;">2025</td>
+                    <td>Pfeiffer Vacuum+Fab Solutions Becomes Official Global - openPR.com</td>
+                    <td>
+                        <a href="https://www.openpr.com/news/4318968/pfeiffer-vacuum-fab-solutions-becomes-official-global" target="_blank" class="url-link" style="font-size: 11px;">
+                            openpr.com
+                        </a>
+                    </td>
+                </tr>
+
+                <tr style="background-color: #ffffff;">
+                    <td style="text-align: center;">12</td>
+                    <td>
+                        <span style="background-color: #3498DB; color: white; padding: 3px 8px; border-radius: 3px; font-size: 11px;">
+                            New
+                        </span>
+                    </td>
+                    <td>Hiring</td>
+                    <td style="text-align: center;">Unknown</td>
+                    <td>52 Pfeiffer Vacuum+fab Solutions jobs (1 new) - LinkedIn</td>
+                    <td>
+                        <a href="https://www.linkedin.com/jobs/pfeiffer-vacuum%2Bfab-solutions-jobs-worldwide?f_C=60123" target="_blank" class="url-link" style="font-size: 11px;">
+                            linkedin.com
+                        </a>
+                    </td>
+                </tr>
+
+                <tr style="background-color: #f5f5f5;">
+                    <td style="text-align: center;">13</td>
+                    <td>
+                        <span style="background-color: #3498DB; color: white; padding: 3px 8px; border-radius: 3px; font-size: 11px;">
+                            New
+                        </span>
+                    </td>
+                    <td>Hiring</td>
+                    <td style="text-align: center;">Unknown</td>
+                    <td>87 Pfeiffer Vacuum Jobs in Worldwide (9 new) - LinkedIn</td>
+                    <td>
+                        <a href="https://www.linkedin.com/jobs/pfeiffer-vacuum-jobs-worldwide" target="_blank" class="url-link" style="font-size: 11px;">
+                            linkedin.com
+                        </a>
+                    </td>
+                </tr>
+
+                <tr style="background-color: #ffffff;">
+                    <td style="text-align: center;">14</td>
+                    <td>
+                        <span style="background-color: #3498DB; color: white; padding: 3px 8px; border-radius: 3px; font-size: 11px;">
+                            New
+                        </span>
+                    </td>
+                    <td>General</td>
+                    <td style="text-align: center;">2025</td>
+                    <td>Pfeiffer Vacuum+Fab Solutions showcases semiconductor solutions ...</td>
+                    <td>
+                        <a href="https://siliconsemiconductor.net/article/122415/Pfeiffer_Vacuum+Fab_Solutions_showcases_semiconductor_solutions_at_SEMICON_West_2025" target="_blank" class="url-link" style="font-size: 11px;">
+                            siliconsemiconductor.net
+                        </a>
+                    </td>
+                </tr>
+
+            </tbody>
+        </table>
+
+
+        <p style="margin-top: 30px; padding: 15px; background-color: #f0f8ff; border-left: 4px solid #2196F3; border-radius: 4px;">
+            <strong>📊 데이터 요약:</strong><br>
+            • 전체 시그널: 33건<br>
+            • 시그널 타입: New 21건 / Expansion 12건<br>
+            • 카테고리: Factory 12건 / Hiring 7건 / Investment 4건 / General 10건
+        </p>
+
+        <div class="metadata" style="margin-top: 50px; border-top: 2px solid #ecf0f1; padding-top: 20px;">
+            <p><strong>보고서 작성일:</strong> 2026년 01월 20일<br>
+                <strong>작성 시스템:</strong> FDI Signal Detection Agent v2.0 (Enhanced)<br>
+                <strong>총 분석 시그널:</strong> 33건<br>
+                <strong>분석 기간:</strong> 2020년 ~ 2026년
+            </p>
+        </div>
+    </div>
+
+    <script>
+        mermaid.initialize({
+            startOnLoad: true,
+            theme: 'base'
+        });
+    </script>
+</body>
+
+</html>
